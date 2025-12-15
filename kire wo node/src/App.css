@@ -1,0 +1,14 @@
+.sec1{
+ position: relative;
+             
+              top: 0px;
+              
+              box-shadow: 2px 3px 20px  rgb(139, 139, 127);
+              background-color:rgb(47, 47, 47); 
+}
+.under{
+    text-decoration: none;
+}
+.child-flexible-remainder1{
+    border-radius: 8px;
+}

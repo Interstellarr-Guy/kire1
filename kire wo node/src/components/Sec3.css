@@ -1,0 +1,22 @@
+/* src/Layout.css */
+
+.parent-flex-container {
+  display: flex;
+  min-height: 200px; /* Example height */
+  border: 2px solid #00f61d;
+}
+
+/* 1. The Fixed 10% Child (Your 'Static' Component) */
+.child-fixed-11 {
+  /* flex: [grow] [shrink] [basis] */
+  flex: 0 0 18%; 
+  background-color: #000000; /* Bootstrap green light */
+  padding: 15px;
+}
+
+/* 2. The Flexible Remaining Child */
+.child-flexible-remainder1 {
+  flex: 1; /* Takes up all the remaining space (90%) */
+  background-color: #202020; /* Bootstrap blue light */
+  padding: 15px;
+}

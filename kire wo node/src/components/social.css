@@ -1,0 +1,29 @@
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: transparent;
+    border: 0.2rem solid beige;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.3s ease;
+   
+}
+.social-icons a:hover{
+        color: black;
+        transform:scale(1.07)translatey(-2px);
+        background-color: beige;
+        box-shadow:0 0 25px beige;
+
+}
+    .ic{
+    text-decoration: none;
+    color: brown;
+      }
+    .ic:hover{
+        color: rgb(179, 179, 178);
+        transition: 50ms ease;}
+       
